@@ -13,4 +13,4 @@ Aktif bir alarm durumunda, konum belirlemek için GPS aktive edilmelidir. GPS ka
 SOS düğmesiyle sessiz bir alarm tetiklenebilir.
 
 ## Menü
-Özellikler ayrıca menüyü açarak da erişilebilir. Menüde hızlı erişilmesine gerek olmayan gelişmiş ve global ayarlar da bulunacak, ayrıca uygulama sürümü ve kullanıcı adı gibi bilgiler gösterilmelidir.
+Tüm özelliklere hamburger menüyü açarak da erişilebilir. Menüde hızlı erişilmesine gerek olmayan gelişmiş ve global ayarlar da bulunacak, ayrıca uygulama sürümü ve kullanıcı adı gibi bilgiler gösterilmelidir.
