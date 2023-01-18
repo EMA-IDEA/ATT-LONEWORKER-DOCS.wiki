@@ -23,7 +23,7 @@
 * Uygulama erişimi yalnızca doğrulama ile
 * Alarm sunucusuna bağlı olmadan bağımsız çalışma (Standalone)
 
-###Konum Alarmi:
+### Konum Alarmi:
 Tilt angle(Neigungswinkel):
 Egim için ayar, bir eğimde 0° ila 45° arası cihazlar için alarm tetiklenir
 
