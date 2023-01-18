@@ -23,6 +23,13 @@
 * Uygulama erişimi yalnızca doğrulama ile
 * Alarm sunucusuna bağlı olmadan bağımsız çalışma (Standalone)
 
+### Alarmlama: 
+* Alarm aktif/pasif etme
+* SOS Alarmi aktif/Pasif etme
+* Düsme sinyali sonrasi alarmlama süresi , ayarlanan süre sonunda alarm verilir 
+
+![image](https://user-images.githubusercontent.com/13101118/213199394-b8b1a5c3-a946-4288-a5d5-f21baaabe2ff.png)
+
 ### Konum Alarmi:
 * Tilt angle(Neigungswinkel):
 Egim için ayar, bir eğimde 0° ila 45° arası cihazlar için alarm tetiklenir
