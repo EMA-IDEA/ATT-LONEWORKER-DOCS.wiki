@@ -1,7 +1,7 @@
 Dashboard, özelliklerin ve durumlarının bir özetini sunar.
 Uygulamanın özellikleri ihtiyaçlara uygun olarak yapılandırılabilir veya devre dışı bırakılabilir.
 
-![image](https://user-images.githubusercontent.com/13101118/207460764-d1dd2a81-d7f8-40d0-a42e-6a593d22c65b.png) 
+
 
 ## Alarmlama
 Bu panel, uygulamanın alarm durumunda olup olmadığını gösterir. Alarmlar yalnızca aktif durumunda ise tetiklenir.
