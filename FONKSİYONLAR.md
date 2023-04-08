@@ -29,7 +29,7 @@
 * Düsme sinyali sonrasi alarmlama süresi , ayarlanan süre sonunda alarm verilir 
 
 
-### Konum Alarmi:
+### Eğim Alarmi:
 * Tilt angle(Neigungswinkel):
 Egim için ayar, bir eğimde 0° ila 45° arası cihazlar için alarm tetiklenir
 
